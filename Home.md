@@ -1,1 +1,1 @@
-You can find the documentation [here](https://arcadian-dream.readthedocs.io).
+You can find the documentation [here](https://arcadiandream.reimaden.net).
